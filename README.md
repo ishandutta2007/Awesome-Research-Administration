@@ -135,6 +135,11 @@ Below is the structured analysis of top commercial research administration softw
 * **Target Audience**: Mid-sized research universities and growing sponsored programs offices.
 * **Key Features**: Highly customizable form engines; Non-Financial Agreements (NFAs, DUAs, MTAs) tracking; Effort Certification; comprehensive IRB and IBC committee modules.
 
+#### 11. 🗳️ [InfoReady](https://www.inforeadycorp.com/)
+* **Category**: Limited Submissions, Internal Funding & Competition Management
+* **Target Audience**: University research offices, provost offices, graduate schools, honors and undergraduate research programs, medical and research centers, and foundations — trusted by 270+ institutions and organizations.
+* **Key Features**: No-code form, routing, and report builder; Limited Submissions and internal seed-grant workflows; fellowships, nominations, and awards; multi-stage review with conditional logic, reviewer assignment, and flexible (including blinded) scoring; automated notifications and deadline reminders; post-award progress reporting and audit tracking.
+
 ---
 
 ## 🔓 Open-Source GitHub Projects
